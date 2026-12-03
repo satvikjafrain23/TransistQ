@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+backend/.venv/
+backend/venv/
+.venv/
+venv/
+
+# Runtime SQLite, uploaded datasets & trained binary artifacts
+backend/data/*.db
+backend/data/*.sqlite
+backend/data/uploads/*
+!backend/data/uploads/.gitkeep
+backend/models/*.joblib
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
